@@ -3,7 +3,7 @@
 </p>
 
 ## BeeHawk
-***
+
 [![License](https://img.shields.io/badge/License-Apache_2.0_%2B_Commons_Clause-brightgreen.svg)](./LICENSE)
 ![Version](https://img.shields.io/badge/version-0.0.1-informational)
 ![Python](https://img.shields.io/badge/python-%3E%3D3.13-yellow)
