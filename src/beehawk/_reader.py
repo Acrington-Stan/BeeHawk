@@ -10,9 +10,10 @@ class FileWalker:
         self.dset_path = dset_path #change to data_s
         self.mz_path = mz_path # change to data_mz
 
-    def find_spectra(self, f, pattern="signal", root_group=None):
+    @staticmethod
+    def find_spectra(file, pattern="signal", root_group=None):
         matches = []
-        root = f if root_group is None else f[root_group]
+        root = file if root_group is None else file[root_group]
 
         def spectre(name, obj):
             if isinstance(obj, h5py.Dataset):
@@ -24,9 +25,9 @@ class FileWalker:
 
         return matches
 
-    def find_mz(self, f, root_group=None):
+    def find_mz(self, file, root_group=None):
         matches = []
-        root = f if root_group is None else f[root_group]
+        root = file if root_group is None else file[root_group]
 
         def visitor(name, obj):
             if isinstance(obj, h5py.Dataset):
